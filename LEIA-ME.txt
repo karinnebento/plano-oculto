@@ -1,0 +1,17 @@
+PLANO OCULTO — MANUAL DIGITAL
+
+O site está no arquivo index.html. As imagens (logo e tabuleiro) já estão incorporadas no próprio HTML, então não é necessário enviar arquivos de imagem separados.
+
+PUBLICAR GRATUITAMENTE PELO GITHUB PAGES
+1. Entre em https://github.com e crie uma conta gratuita, caso ainda não tenha.
+2. Crie um repositório público com o nome plano-oculto.
+3. Envie o arquivo index.html para a página principal do repositório (Add file > Upload files).
+4. Abra Settings > Pages.
+5. Em Build and deployment, selecione Deploy from a branch.
+6. Escolha a branch main e a pasta /(root), depois clique em Save.
+7. Aguarde a publicação. O GitHub mostrará o endereço público do site na própria seção Pages.
+
+O endereço ficará no formato https://SEU-USUARIO.github.io/plano-oculto/ .
+
+OBSERVAÇÃO
+A fonte Open Sans é carregada do Google Fonts quando há conexão com a internet. O restante do site, incluindo as imagens, está dentro do arquivo index.html.
